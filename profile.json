@@ -1,0 +1,10 @@
+{
+    "start_city": "Padokea",
+    "gold": 0,
+    "reputation": 1.0,
+    "skills": {
+        "stealth": 1,
+        "combat": 1,
+        "tracking": 1
+    }
+}

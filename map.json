@@ -1,0 +1,136 @@
+{
+    "cities": [
+        "Padokea",
+        "Yorknew",
+        "Meteor City",
+        "NGL",
+        "Gordeau",
+        "Kakin",
+        "Whale Island",
+        "Heavens Arena",
+        "Greed Island",
+        "Zaban"
+    ],
+    "distances": {
+        "Padokea": {
+            "Padokea": 0,
+            "Yorknew": 2,
+            "Meteor City": 1,
+            "NGL": 5,
+            "Gordeau": 4,
+            "Kakin": 4,
+            "Whale Island": 3,
+            "Heavens Arena": 2,
+            "Greed Island": 9,
+            "Zaban": 2
+        },
+        "Yorknew": {
+            "Padokea": 2,
+            "Yorknew": 0,
+            "Meteor City": 10,
+            "NGL": 7,
+            "Gordeau": 1,
+            "Kakin": 1,
+            "Whale Island": 2,
+            "Heavens Arena": 4,
+            "Greed Island": 4,
+            "Zaban": 9
+        },
+        "Meteor City": {
+            "Padokea": 1,
+            "Yorknew": 10,
+            "Meteor City": 0,
+            "NGL": 10,
+            "Gordeau": 1,
+            "Kakin": 9,
+            "Whale Island": 4,
+            "Heavens Arena": 9,
+            "Greed Island": 7,
+            "Zaban": 4
+        },
+        "NGL": {
+            "Padokea": 5,
+            "Yorknew": 7,
+            "Meteor City": 10,
+            "NGL": 0,
+            "Gordeau": 8,
+            "Kakin": 10,
+            "Whale Island": 5,
+            "Heavens Arena": 1,
+            "Greed Island": 3,
+            "Zaban": 7
+        },
+        "Gordeau": {
+            "Padokea": 4,
+            "Yorknew": 1,
+            "Meteor City": 1,
+            "NGL": 8,
+            "Gordeau": 0,
+            "Kakin": 6,
+            "Whale Island": 5,
+            "Heavens Arena": 3,
+            "Greed Island": 4,
+            "Zaban": 6
+        },
+        "Kakin": {
+            "Padokea": 4,
+            "Yorknew": 1,
+            "Meteor City": 9,
+            "NGL": 10,
+            "Gordeau": 6,
+            "Kakin": 0,
+            "Whale Island": 2,
+            "Heavens Arena": 2,
+            "Greed Island": 7,
+            "Zaban": 2
+        },
+        "Whale Island": {
+            "Padokea": 3,
+            "Yorknew": 2,
+            "Meteor City": 4,
+            "NGL": 5,
+            "Gordeau": 5,
+            "Kakin": 2,
+            "Whale Island": 0,
+            "Heavens Arena": 6,
+            "Greed Island": 6,
+            "Zaban": 10
+        },
+        "Heavens Arena": {
+            "Padokea": 2,
+            "Yorknew": 4,
+            "Meteor City": 9,
+            "NGL": 1,
+            "Gordeau": 3,
+            "Kakin": 2,
+            "Whale Island": 6,
+            "Heavens Arena": 0,
+            "Greed Island": 5,
+            "Zaban": 1
+        },
+        "Greed Island": {
+            "Padokea": 9,
+            "Yorknew": 4,
+            "Meteor City": 7,
+            "NGL": 3,
+            "Gordeau": 4,
+            "Kakin": 7,
+            "Whale Island": 6,
+            "Heavens Arena": 5,
+            "Greed Island": 0,
+            "Zaban": 8
+        },
+        "Zaban": {
+            "Padokea": 2,
+            "Yorknew": 9,
+            "Meteor City": 4,
+            "NGL": 7,
+            "Gordeau": 6,
+            "Kakin": 2,
+            "Whale Island": 10,
+            "Heavens Arena": 1,
+            "Greed Island": 8,
+            "Zaban": 0
+        }
+    }
+}

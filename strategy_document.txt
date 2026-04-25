@@ -1,0 +1,27 @@
+STRATEGY DOCUMENT
+
+1. Contract Selection Algorithm:
+A greedy heuristic approach was selected. Contracts are filtered by the current skill requirements.
+Valid contracts are scored using the ratio: (Expected Gold) / (Total Time + 1).
+Expected Gold is the contract's base gold multiplied by the current reputation multiplier.
+Total Time includes the travel time from the current city and expected execution time (padded by 10% to account for complications).
+Only contracts that have a reasonable deadline margin are considered.
+
+2. Route Optimization Approach:
+Once up to 5 contracts are accepted, the engine selects the next contract to execute based on an Earliest Deadline First (EDF) variant.
+It evaluates the margin: `Deadline - (Current Day + Travel Time + Execution Time)`.
+The contract with the smallest non-negative margin is prioritized to minimize the chance of missed deadlines.
+
+3. Skill Progression Modeling:
+Skills dictate which contracts are added to the 'available' pool.
+When a contract is successfully executed, skill gains are immediately applied.
+The engine then scans the remaining unaccepted contracts to determine which ones have newly become valid, logging this in the skill progression log.
+This allows the engine to dynamically prioritize easy "skill farming" contracts early on, which organically opens up high-reward contracts as time progresses.
+
+4. Handling Uncertainty (Complications and Traps):
+- Traps: Evaluated immediately upon accepting a contract. A trap increases skill requirements by 1 tier. If the new requirements exceed current skills, the contract is abandoned, and a 10% reputation penalty is absorbed to prevent wasting travel/execution time.
+- Complications: Evaluated at execution time. A 20% chance increases the execution time by 1.5x (rounded up). The engine pads its deadline margin estimations when initially accepting contracts to absorb some of this risk.
+
+5. Tradeoffs Considered:
+- Gold vs Risk: High gold contracts often have tight deadlines. The greedy selection penalizes risky contracts by dividing by total expected time.
+- Speed vs Skill Farming: The engine implicitly values skill farming early since high-tier contracts are locked out. However, if an easy contract offers minimal gold but no skill gain, it will be skipped in favor of ones with better rewards or skill boosts.

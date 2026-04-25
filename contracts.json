@@ -1,0 +1,914 @@
+[
+    {
+        "id": "C01",
+        "target": "Target_1",
+        "city": "Greed Island",
+        "gold": 313,
+        "deadline": 95,
+        "execution_time": 7,
+        "skill_reqs": {
+            "stealth": 0,
+            "combat": 1,
+            "tracking": 1
+        },
+        "skill_gains": {
+            "tracking": 1,
+            "stealth": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C02",
+        "target": "Target_2",
+        "city": "Padokea",
+        "gold": 508,
+        "deadline": 79,
+        "execution_time": 2,
+        "skill_reqs": {
+            "stealth": 0,
+            "combat": 1,
+            "tracking": 0
+        },
+        "skill_gains": {
+            "combat": 1,
+            "tracking": 1
+        },
+        "is_trap": true,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C03",
+        "target": "Target_3",
+        "city": "Kakin",
+        "gold": 337,
+        "deadline": 63,
+        "execution_time": 6,
+        "skill_reqs": {
+            "stealth": 0,
+            "combat": 0,
+            "tracking": 1
+        },
+        "skill_gains": {
+            "combat": 1,
+            "tracking": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C04",
+        "target": "Target_4",
+        "city": "Greed Island",
+        "gold": 282,
+        "deadline": 28,
+        "execution_time": 4,
+        "skill_reqs": {
+            "stealth": 0,
+            "combat": 0,
+            "tracking": 1
+        },
+        "skill_gains": {
+            "tracking": 1,
+            "stealth": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C05",
+        "target": "Target_5",
+        "city": "Kakin",
+        "gold": 398,
+        "deadline": 56,
+        "execution_time": 4,
+        "skill_reqs": {
+            "stealth": 0,
+            "combat": 0,
+            "tracking": 1
+        },
+        "skill_gains": {
+            "combat": 1,
+            "tracking": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C06",
+        "target": "Target_6",
+        "city": "Whale Island",
+        "gold": 528,
+        "deadline": 55,
+        "execution_time": 6,
+        "skill_reqs": {
+            "stealth": 1,
+            "combat": 0,
+            "tracking": 0
+        },
+        "skill_gains": {
+            "stealth": 1,
+            "combat": 1
+        },
+        "is_trap": true,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C07",
+        "target": "Target_7",
+        "city": "Meteor City",
+        "gold": 655,
+        "deadline": 118,
+        "execution_time": 5,
+        "skill_reqs": {
+            "stealth": 1,
+            "combat": 1,
+            "tracking": 1
+        },
+        "skill_gains": {
+            "combat": 1,
+            "tracking": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C08",
+        "target": "Target_8",
+        "city": "Padokea",
+        "gold": 578,
+        "deadline": 107,
+        "execution_time": 2,
+        "skill_reqs": {
+            "stealth": 1,
+            "combat": 1,
+            "tracking": 1
+        },
+        "skill_gains": {
+            "stealth": 1,
+            "tracking": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C09",
+        "target": "Target_9",
+        "city": "Gordeau",
+        "gold": 466,
+        "deadline": 180,
+        "execution_time": 4,
+        "skill_reqs": {
+            "stealth": 0,
+            "combat": 1,
+            "tracking": 1
+        },
+        "skill_gains": {
+            "combat": 1,
+            "stealth": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C10",
+        "target": "Target_10",
+        "city": "Meteor City",
+        "gold": 546,
+        "deadline": 102,
+        "execution_time": 5,
+        "skill_reqs": {
+            "stealth": 0,
+            "combat": 1,
+            "tracking": 1
+        },
+        "skill_gains": {
+            "stealth": 1,
+            "combat": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C11",
+        "target": "Target_11",
+        "city": "Gordeau",
+        "gold": 332,
+        "deadline": 40,
+        "execution_time": 2,
+        "skill_reqs": {
+            "stealth": 1,
+            "combat": 1,
+            "tracking": 0
+        },
+        "skill_gains": {
+            "combat": 1,
+            "stealth": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C12",
+        "target": "Target_12",
+        "city": "Meteor City",
+        "gold": 335,
+        "deadline": 87,
+        "execution_time": 6,
+        "skill_reqs": {
+            "stealth": 1,
+            "combat": 0,
+            "tracking": 1
+        },
+        "skill_gains": {
+            "tracking": 1,
+            "combat": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C13",
+        "target": "Target_13",
+        "city": "NGL",
+        "gold": 615,
+        "deadline": 132,
+        "execution_time": 6,
+        "skill_reqs": {
+            "stealth": 0,
+            "combat": 0,
+            "tracking": 0
+        },
+        "skill_gains": {
+            "combat": 1,
+            "stealth": 1
+        },
+        "is_trap": true,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C14",
+        "target": "Target_14",
+        "city": "Greed Island",
+        "gold": 327,
+        "deadline": 38,
+        "execution_time": 7,
+        "skill_reqs": {
+            "stealth": 1,
+            "combat": 0,
+            "tracking": 1
+        },
+        "skill_gains": {
+            "combat": 1,
+            "stealth": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C15",
+        "target": "Target_15",
+        "city": "Yorknew",
+        "gold": 493,
+        "deadline": 74,
+        "execution_time": 6,
+        "skill_reqs": {
+            "stealth": 1,
+            "combat": 0,
+            "tracking": 1
+        },
+        "skill_gains": {
+            "combat": 1,
+            "stealth": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C16",
+        "target": "Target_16",
+        "city": "Heavens Arena",
+        "gold": 603,
+        "deadline": 44,
+        "execution_time": 7,
+        "skill_reqs": {
+            "stealth": 4,
+            "combat": 2,
+            "tracking": 1
+        },
+        "skill_gains": {},
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C17",
+        "target": "Target_17",
+        "city": "Yorknew",
+        "gold": 241,
+        "deadline": 83,
+        "execution_time": 3,
+        "skill_reqs": {
+            "stealth": 4,
+            "combat": 3,
+            "tracking": 1
+        },
+        "skill_gains": {
+            "stealth": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C18",
+        "target": "Target_18",
+        "city": "NGL",
+        "gold": 697,
+        "deadline": 45,
+        "execution_time": 2,
+        "skill_reqs": {
+            "stealth": 1,
+            "combat": 4,
+            "tracking": 5
+        },
+        "skill_gains": {
+            "tracking": 1
+        },
+        "is_trap": true,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C19",
+        "target": "Target_19",
+        "city": "NGL",
+        "gold": 375,
+        "deadline": 74,
+        "execution_time": 5,
+        "skill_reqs": {
+            "stealth": 4,
+            "combat": 4,
+            "tracking": 4
+        },
+        "skill_gains": {
+            "combat": 1,
+            "tracking": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C20",
+        "target": "Target_20",
+        "city": "Heavens Arena",
+        "gold": 456,
+        "deadline": 59,
+        "execution_time": 3,
+        "skill_reqs": {
+            "stealth": 4,
+            "combat": 5,
+            "tracking": 4
+        },
+        "skill_gains": {
+            "stealth": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C21",
+        "target": "Target_21",
+        "city": "Kakin",
+        "gold": 279,
+        "deadline": 148,
+        "execution_time": 6,
+        "skill_reqs": {
+            "stealth": 1,
+            "combat": 5,
+            "tracking": 4
+        },
+        "skill_gains": {
+            "stealth": 1,
+            "tracking": 1
+        },
+        "is_trap": true,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C22",
+        "target": "Target_22",
+        "city": "Zaban",
+        "gold": 224,
+        "deadline": 165,
+        "execution_time": 3,
+        "skill_reqs": {
+            "stealth": 2,
+            "combat": 4,
+            "tracking": 1
+        },
+        "skill_gains": {
+            "combat": 1,
+            "tracking": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C23",
+        "target": "Target_23",
+        "city": "Zaban",
+        "gold": 477,
+        "deadline": 100,
+        "execution_time": 3,
+        "skill_reqs": {
+            "stealth": 3,
+            "combat": 3,
+            "tracking": 2
+        },
+        "skill_gains": {
+            "stealth": 1,
+            "combat": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C24",
+        "target": "Target_24",
+        "city": "Yorknew",
+        "gold": 334,
+        "deadline": 45,
+        "execution_time": 2,
+        "skill_reqs": {
+            "stealth": 4,
+            "combat": 5,
+            "tracking": 5
+        },
+        "skill_gains": {
+            "tracking": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C25",
+        "target": "Target_25",
+        "city": "Yorknew",
+        "gold": 660,
+        "deadline": 60,
+        "execution_time": 5,
+        "skill_reqs": {
+            "stealth": 2,
+            "combat": 3,
+            "tracking": 3
+        },
+        "skill_gains": {},
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C26",
+        "target": "Target_26",
+        "city": "Greed Island",
+        "gold": 234,
+        "deadline": 54,
+        "execution_time": 4,
+        "skill_reqs": {
+            "stealth": 5,
+            "combat": 3,
+            "tracking": 1
+        },
+        "skill_gains": {
+            "stealth": 1,
+            "combat": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C27",
+        "target": "Target_27",
+        "city": "Zaban",
+        "gold": 317,
+        "deadline": 149,
+        "execution_time": 5,
+        "skill_reqs": {
+            "stealth": 3,
+            "combat": 2,
+            "tracking": 3
+        },
+        "skill_gains": {
+            "stealth": 1,
+            "tracking": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C28",
+        "target": "Target_28",
+        "city": "Gordeau",
+        "gold": 192,
+        "deadline": 87,
+        "execution_time": 3,
+        "skill_reqs": {
+            "stealth": 1,
+            "combat": 3,
+            "tracking": 2
+        },
+        "skill_gains": {},
+        "is_trap": true,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C29",
+        "target": "Target_29",
+        "city": "Yorknew",
+        "gold": 563,
+        "deadline": 114,
+        "execution_time": 6,
+        "skill_reqs": {
+            "stealth": 2,
+            "combat": 5,
+            "tracking": 1
+        },
+        "skill_gains": {
+            "tracking": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C30",
+        "target": "Target_30",
+        "city": "Padokea",
+        "gold": 333,
+        "deadline": 110,
+        "execution_time": 6,
+        "skill_reqs": {
+            "stealth": 2,
+            "combat": 2,
+            "tracking": 1
+        },
+        "skill_gains": {},
+        "is_trap": true,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C31",
+        "target": "Target_31",
+        "city": "NGL",
+        "gold": 652,
+        "deadline": 26,
+        "execution_time": 3,
+        "skill_reqs": {
+            "stealth": 2,
+            "combat": 2,
+            "tracking": 4
+        },
+        "skill_gains": {},
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C32",
+        "target": "Target_32",
+        "city": "NGL",
+        "gold": 326,
+        "deadline": 29,
+        "execution_time": 5,
+        "skill_reqs": {
+            "stealth": 2,
+            "combat": 1,
+            "tracking": 4
+        },
+        "skill_gains": {
+            "stealth": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C33",
+        "target": "Target_33",
+        "city": "NGL",
+        "gold": 304,
+        "deadline": 104,
+        "execution_time": 4,
+        "skill_reqs": {
+            "stealth": 1,
+            "combat": 2,
+            "tracking": 4
+        },
+        "skill_gains": {
+            "tracking": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C34",
+        "target": "Target_34",
+        "city": "Whale Island",
+        "gold": 577,
+        "deadline": 49,
+        "execution_time": 4,
+        "skill_reqs": {
+            "stealth": 5,
+            "combat": 3,
+            "tracking": 1
+        },
+        "skill_gains": {
+            "stealth": 1,
+            "tracking": 1
+        },
+        "is_trap": true,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C35",
+        "target": "Target_35",
+        "city": "Whale Island",
+        "gold": 466,
+        "deadline": 150,
+        "execution_time": 2,
+        "skill_reqs": {
+            "stealth": 3,
+            "combat": 4,
+            "tracking": 5
+        },
+        "skill_gains": {
+            "tracking": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C36",
+        "target": "Target_36",
+        "city": "Padokea",
+        "gold": 516,
+        "deadline": 130,
+        "execution_time": 2,
+        "skill_reqs": {
+            "stealth": 5,
+            "combat": 2,
+            "tracking": 3
+        },
+        "skill_gains": {},
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C37",
+        "target": "Target_37",
+        "city": "Yorknew",
+        "gold": 638,
+        "deadline": 124,
+        "execution_time": 4,
+        "skill_reqs": {
+            "stealth": 3,
+            "combat": 5,
+            "tracking": 3
+        },
+        "skill_gains": {
+            "combat": 1,
+            "tracking": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C38",
+        "target": "Target_38",
+        "city": "Whale Island",
+        "gold": 636,
+        "deadline": 97,
+        "execution_time": 5,
+        "skill_reqs": {
+            "stealth": 2,
+            "combat": 5,
+            "tracking": 5
+        },
+        "skill_gains": {
+            "combat": 1,
+            "tracking": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C39",
+        "target": "Target_39",
+        "city": "Zaban",
+        "gold": 580,
+        "deadline": 133,
+        "execution_time": 7,
+        "skill_reqs": {
+            "stealth": 3,
+            "combat": 4,
+            "tracking": 4
+        },
+        "skill_gains": {
+            "stealth": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C40",
+        "target": "Target_40",
+        "city": "Meteor City",
+        "gold": 567,
+        "deadline": 178,
+        "execution_time": 4,
+        "skill_reqs": {
+            "stealth": 1,
+            "combat": 3,
+            "tracking": 5
+        },
+        "skill_gains": {
+            "stealth": 1,
+            "tracking": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C41",
+        "target": "Target_41",
+        "city": "NGL",
+        "gold": 205,
+        "deadline": 141,
+        "execution_time": 6,
+        "skill_reqs": {
+            "stealth": 1,
+            "combat": 1,
+            "tracking": 2
+        },
+        "skill_gains": {
+            "combat": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C42",
+        "target": "Target_42",
+        "city": "NGL",
+        "gold": 657,
+        "deadline": 82,
+        "execution_time": 3,
+        "skill_reqs": {
+            "stealth": 4,
+            "combat": 4,
+            "tracking": 4
+        },
+        "skill_gains": {
+            "combat": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C43",
+        "target": "Target_43",
+        "city": "Yorknew",
+        "gold": 608,
+        "deadline": 152,
+        "execution_time": 5,
+        "skill_reqs": {
+            "stealth": 4,
+            "combat": 2,
+            "tracking": 2
+        },
+        "skill_gains": {
+            "stealth": 1,
+            "combat": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C44",
+        "target": "Target_44",
+        "city": "Heavens Arena",
+        "gold": 691,
+        "deadline": 101,
+        "execution_time": 5,
+        "skill_reqs": {
+            "stealth": 5,
+            "combat": 5,
+            "tracking": 5
+        },
+        "skill_gains": {},
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C45",
+        "target": "Target_45",
+        "city": "Greed Island",
+        "gold": 478,
+        "deadline": 86,
+        "execution_time": 3,
+        "skill_reqs": {
+            "stealth": 2,
+            "combat": 4,
+            "tracking": 4
+        },
+        "skill_gains": {
+            "combat": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C46",
+        "target": "Target_46",
+        "city": "NGL",
+        "gold": 350,
+        "deadline": 80,
+        "execution_time": 4,
+        "skill_reqs": {
+            "stealth": 4,
+            "combat": 1,
+            "tracking": 3
+        },
+        "skill_gains": {
+            "tracking": 1
+        },
+        "is_trap": true,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C47",
+        "target": "Target_47",
+        "city": "Whale Island",
+        "gold": 505,
+        "deadline": 126,
+        "execution_time": 5,
+        "skill_reqs": {
+            "stealth": 2,
+            "combat": 2,
+            "tracking": 1
+        },
+        "skill_gains": {
+            "tracking": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C48",
+        "target": "Target_48",
+        "city": "Whale Island",
+        "gold": 664,
+        "deadline": 117,
+        "execution_time": 5,
+        "skill_reqs": {
+            "stealth": 5,
+            "combat": 1,
+            "tracking": 5
+        },
+        "skill_gains": {
+            "stealth": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C49",
+        "target": "Target_49",
+        "city": "Whale Island",
+        "gold": 565,
+        "deadline": 144,
+        "execution_time": 3,
+        "skill_reqs": {
+            "stealth": 5,
+            "combat": 5,
+            "tracking": 2
+        },
+        "skill_gains": {
+            "stealth": 1
+        },
+        "is_trap": false,
+        "complication_chance": 0.2
+    },
+    {
+        "id": "C50",
+        "target": "Target_50",
+        "city": "Whale Island",
+        "gold": 580,
+        "deadline": 179,
+        "execution_time": 6,
+        "skill_reqs": {
+            "stealth": 2,
+            "combat": 4,
+            "tracking": 2
+        },
+        "skill_gains": {
+            "stealth": 1
+        },
+        "is_trap": true,
+        "complication_chance": 0.2
+    }
+]

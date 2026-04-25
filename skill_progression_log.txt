@@ -1,0 +1,27 @@
+Day 8: Completed C15. Skills updated from {'stealth': 1, 'combat': 1, 'tracking': 1} to {'stealth': 2, 'combat': 2, 'tracking': 1}
+ -> Unlocked new contracts: C30, C47
+Day 12: Completed C11. Skills updated from {'stealth': 2, 'combat': 2, 'tracking': 1} to {'stealth': 3, 'combat': 3, 'tracking': 1}
+Day 18: Completed C10. Skills updated from {'stealth': 3, 'combat': 3, 'tracking': 1} to {'stealth': 4, 'combat': 4, 'tracking': 1}
+ -> Unlocked new contracts: C16, C17, C22
+Day 24: Completed C12. Skills updated from {'stealth': 4, 'combat': 4, 'tracking': 1} to {'stealth': 4, 'combat': 5, 'tracking': 2}
+ -> Unlocked new contracts: C23, C28, C29, C41, C43, C50
+Day 31: Completed C23. Skills updated from {'stealth': 4, 'combat': 5, 'tracking': 2} to {'stealth': 5, 'combat': 6, 'tracking': 2}
+ -> Unlocked new contracts: C26, C34, C49
+Day 43: Completed C08. Skills updated from {'stealth': 5, 'combat': 6, 'tracking': 2} to {'stealth': 6, 'combat': 6, 'tracking': 3}
+ -> Unlocked new contracts: C25, C27, C36, C37, C46
+Day 52: Completed C07. Skills updated from {'stealth': 6, 'combat': 6, 'tracking': 3} to {'stealth': 6, 'combat': 7, 'tracking': 4}
+ -> Unlocked new contracts: C19, C20, C21, C33, C39, C42, C45
+Day 68: Completed C13. Skills updated from {'stealth': 6, 'combat': 7, 'tracking': 4} to {'stealth': 7, 'combat': 8, 'tracking': 4}
+Day 73: Completed C42. Skills updated from {'stealth': 7, 'combat': 8, 'tracking': 4} to {'stealth': 7, 'combat': 9, 'tracking': 4}
+Day 79: Completed C45. Skills updated from {'stealth': 7, 'combat': 9, 'tracking': 4} to {'stealth': 7, 'combat': 10, 'tracking': 4}
+Day 90: Completed C47. Skills updated from {'stealth': 7, 'combat': 10, 'tracking': 4} to {'stealth': 7, 'combat': 10, 'tracking': 5}
+ -> Unlocked new contracts: C35, C38, C40, C44, C48
+Day 98: Completed C37. Skills updated from {'stealth': 7, 'combat': 10, 'tracking': 5} to {'stealth': 7, 'combat': 11, 'tracking': 6}
+Day 109: Completed C49. Skills updated from {'stealth': 7, 'combat': 11, 'tracking': 6} to {'stealth': 8, 'combat': 11, 'tracking': 6}
+Day 114: Completed C48. Skills updated from {'stealth': 8, 'combat': 11, 'tracking': 6} to {'stealth': 9, 'combat': 11, 'tracking': 6}
+Day 121: Completed C43. Skills updated from {'stealth': 9, 'combat': 11, 'tracking': 6} to {'stealth': 10, 'combat': 12, 'tracking': 6}
+Day 128: Completed C21. Skills updated from {'stealth': 10, 'combat': 12, 'tracking': 6} to {'stealth': 11, 'combat': 12, 'tracking': 7}
+Day 135: Completed C27. Skills updated from {'stealth': 11, 'combat': 12, 'tracking': 7} to {'stealth': 12, 'combat': 12, 'tracking': 8}
+Day 148: Completed C35. Skills updated from {'stealth': 12, 'combat': 12, 'tracking': 8} to {'stealth': 12, 'combat': 12, 'tracking': 9}
+Day 161: Completed C22. Skills updated from {'stealth': 12, 'combat': 12, 'tracking': 9} to {'stealth': 12, 'combat': 13, 'tracking': 10}
+Day 177: Completed C50. Skills updated from {'stealth': 12, 'combat': 13, 'tracking': 10} to {'stealth': 13, 'combat': 13, 'tracking': 10}

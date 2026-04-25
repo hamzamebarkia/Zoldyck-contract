@@ -1,0 +1,130 @@
+--- STARTING SIMULATION ---
+Day 0: Started in Padokea. Gold: 0. Reputation: 1.00
+Day 0: Accepted contract C08 (Target: Target_8)
+Day 0: Accepted contract C02 (Target: Target_2)
+Day 0: WARNING! Contract C02 is a TRAP. Difficulty increased.
+Day 0: ABANDONED contract C02. Skills insufficient for trap. Reputation penalty applied.
+Day 0: Accepted contract C07 (Target: Target_7)
+Day 0: Accepted contract C10 (Target: Target_10)
+Day 0: Accepted contract C15 (Target: Target_15)
+Day 0: Accepted contract C06 (Target: Target_6)
+Day 0: WARNING! Contract C06 is a TRAP. Difficulty increased.
+Day 0: ABANDONED contract C06. Skills insufficient for trap. Reputation penalty applied.
+Day 0: Accepted contract C09 (Target: Target_9)
+Day 0: Traveling from Padokea to Yorknew (2 days)
+Day 2: Executing contract C15. Expected: 6, Actual: 6 (Complication: False)
+Day 8: SUCCESS! Contract C15 completed. Earned 399 gold.
+Day 8: Skills improved! {'stealth': 2, 'combat': 2, 'tracking': 1}
+Day 8: Accepted contract C11 (Target: Target_11)
+Day 8: Traveling from Yorknew to Gordeau (1 days)
+Day 9: Executing contract C11. Expected: 2, Actual: 3 (Complication: True)
+Day 12: SUCCESS! Contract C11 completed. Earned 268 gold.
+Day 12: Skills improved! {'stealth': 3, 'combat': 3, 'tracking': 1}
+Day 12: Accepted contract C47 (Target: Target_47)
+Day 12: Traveling from Gordeau to Meteor City (1 days)
+Day 13: Executing contract C10. Expected: 5, Actual: 5 (Complication: False)
+Day 18: SUCCESS! Contract C10 completed. Earned 442 gold.
+Day 18: Skills improved! {'stealth': 4, 'combat': 4, 'tracking': 1}
+Day 18: Accepted contract C12 (Target: Target_12)
+Day 18: Executing contract C12. Expected: 6, Actual: 6 (Complication: False)
+Day 24: SUCCESS! Contract C12 completed. Earned 271 gold.
+Day 24: Skills improved! {'stealth': 4, 'combat': 5, 'tracking': 2}
+Day 24: Accepted contract C23 (Target: Target_23)
+Day 24: Traveling from Meteor City to Zaban (4 days)
+Day 28: Executing contract C23. Expected: 3, Actual: 3 (Complication: False)
+Day 31: SUCCESS! Contract C23 completed. Earned 386 gold.
+Day 31: Skills improved! {'stealth': 5, 'combat': 6, 'tracking': 2}
+Day 31: Accepted contract C16 (Target: Target_16)
+Day 31: Traveling from Zaban to Heavens Arena (1 days)
+Day 32: Executing contract C16. Expected: 7, Actual: 7 (Complication: False)
+Day 39: SUCCESS! Contract C16 completed. Earned 488 gold.
+Day 39: Accepted contract C13 (Target: Target_13)
+Day 39: WARNING! Contract C13 is a TRAP. Difficulty increased.
+Day 39: Trap on C13 detected but skills are sufficient. Proceeding.
+Day 39: Traveling from Heavens Arena to Padokea (2 days)
+Day 41: Executing contract C08. Expected: 2, Actual: 2 (Complication: False)
+Day 43: SUCCESS! Contract C08 completed. Earned 468 gold.
+Day 43: Skills improved! {'stealth': 6, 'combat': 6, 'tracking': 3}
+Day 43: Accepted contract C36 (Target: Target_36)
+Day 43: Traveling from Padokea to Meteor City (1 days)
+Day 44: Executing contract C07. Expected: 5, Actual: 8 (Complication: True)
+Day 52: SUCCESS! Contract C07 completed. Earned 530 gold.
+Day 52: Skills improved! {'stealth': 6, 'combat': 7, 'tracking': 4}
+Day 52: Accepted contract C49 (Target: Target_49)
+Day 52: Traveling from Meteor City to NGL (10 days)
+Day 62: Executing contract C13. Expected: 6, Actual: 6 (Complication: False)
+Day 68: SUCCESS! Contract C13 completed. Earned 498 gold.
+Day 68: Skills improved! {'stealth': 7, 'combat': 8, 'tracking': 4}
+Day 68: Accepted contract C42 (Target: Target_42)
+Day 68: Executing contract C42. Expected: 3, Actual: 5 (Complication: True)
+Day 73: SUCCESS! Contract C42 completed. Earned 532 gold.
+Day 73: Skills improved! {'stealth': 7, 'combat': 9, 'tracking': 4}
+Day 73: Accepted contract C45 (Target: Target_45)
+Day 73: Traveling from NGL to Greed Island (3 days)
+Day 76: Executing contract C45. Expected: 3, Actual: 3 (Complication: False)
+Day 79: SUCCESS! Contract C45 completed. Earned 387 gold.
+Day 79: Skills improved! {'stealth': 7, 'combat': 10, 'tracking': 4}
+Day 79: Accepted contract C37 (Target: Target_37)
+Day 79: Traveling from Greed Island to Whale Island (6 days)
+Day 85: Executing contract C47. Expected: 5, Actual: 5 (Complication: False)
+Day 90: SUCCESS! Contract C47 completed. Earned 409 gold.
+Day 90: Skills improved! {'stealth': 7, 'combat': 10, 'tracking': 5}
+Day 90: Accepted contract C35 (Target: Target_35)
+Day 90: Traveling from Whale Island to Yorknew (2 days)
+Day 92: Executing contract C37. Expected: 4, Actual: 6 (Complication: True)
+Day 98: SUCCESS! Contract C37 completed. Earned 516 gold.
+Day 98: Skills improved! {'stealth': 7, 'combat': 11, 'tracking': 6}
+Day 98: Accepted contract C43 (Target: Target_43)
+Day 98: Traveling from Yorknew to Padokea (2 days)
+Day 100: Executing contract C36. Expected: 2, Actual: 3 (Complication: True)
+Day 103: SUCCESS! Contract C36 completed. Earned 417 gold.
+Day 103: Accepted contract C40 (Target: Target_40)
+Day 103: Traveling from Padokea to Whale Island (3 days)
+Day 106: Executing contract C49. Expected: 3, Actual: 3 (Complication: False)
+Day 109: SUCCESS! Contract C49 completed. Earned 457 gold.
+Day 109: Skills improved! {'stealth': 8, 'combat': 11, 'tracking': 6}
+Day 109: Accepted contract C48 (Target: Target_48)
+Day 109: Executing contract C48. Expected: 5, Actual: 5 (Complication: False)
+Day 114: SUCCESS! Contract C48 completed. Earned 537 gold.
+Day 114: Skills improved! {'stealth': 9, 'combat': 11, 'tracking': 6}
+Day 114: Accepted contract C50 (Target: Target_50)
+Day 114: WARNING! Contract C50 is a TRAP. Difficulty increased.
+Day 114: Trap on C50 detected but skills are sufficient. Proceeding.
+Day 114: Traveling from Whale Island to Yorknew (2 days)
+Day 116: Executing contract C43. Expected: 5, Actual: 5 (Complication: False)
+Day 121: SUCCESS! Contract C43 completed. Earned 492 gold.
+Day 121: Skills improved! {'stealth': 10, 'combat': 12, 'tracking': 6}
+Day 121: Accepted contract C21 (Target: Target_21)
+Day 121: WARNING! Contract C21 is a TRAP. Difficulty increased.
+Day 121: Trap on C21 detected but skills are sufficient. Proceeding.
+Day 121: Traveling from Yorknew to Kakin (1 days)
+Day 122: Executing contract C21. Expected: 6, Actual: 6 (Complication: False)
+Day 128: SUCCESS! Contract C21 completed. Earned 225 gold.
+Day 128: Skills improved! {'stealth': 11, 'combat': 12, 'tracking': 7}
+Day 128: Accepted contract C27 (Target: Target_27)
+Day 128: Traveling from Kakin to Zaban (2 days)
+Day 130: Executing contract C27. Expected: 5, Actual: 5 (Complication: False)
+Day 135: SUCCESS! Contract C27 completed. Earned 256 gold.
+Day 135: Skills improved! {'stealth': 12, 'combat': 12, 'tracking': 8}
+Day 135: Accepted contract C22 (Target: Target_22)
+Day 135: Traveling from Zaban to Whale Island (10 days)
+Day 145: Executing contract C35. Expected: 2, Actual: 3 (Complication: True)
+Day 148: SUCCESS! Contract C35 completed. Earned 377 gold.
+Day 148: Skills improved! {'stealth': 12, 'combat': 12, 'tracking': 9}
+Day 148: Traveling from Whale Island to Zaban (10 days)
+Day 158: Executing contract C22. Expected: 3, Actual: 3 (Complication: False)
+Day 161: SUCCESS! Contract C22 completed. Earned 181 gold.
+Day 161: Skills improved! {'stealth': 12, 'combat': 13, 'tracking': 10}
+Day 161: Traveling from Zaban to Whale Island (10 days)
+Day 171: Executing contract C50. Expected: 6, Actual: 6 (Complication: False)
+Day 177: SUCCESS! Contract C50 completed. Earned 469 gold.
+Day 177: Skills improved! {'stealth': 13, 'combat': 13, 'tracking': 10}
+Day 177: Traveling from Whale Island to Meteor City (4 days)
+Day 181: Executing contract C40. Expected: 4, Actual: 4 (Complication: False)
+Day 185: FAILED contract C40 (Deadline passed during execution). Reputation: 0.73
+Day 185: FAILED contract C09 due to missed deadline. Reputation decreased to 0.66
+--- SIMULATION END ---
+Total Gold: 9005
+Completed: 22
+Failed: 2
+Abandoned: 2
